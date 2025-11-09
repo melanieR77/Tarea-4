@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Roles ARIA</title>
+</head>
+<body>
+  <h1>Ejemplo de Roles ARIA</h1>
+
+  <!-- role="tablist" -->
+  <div role="tablist" aria-label="Navegación de secciones">
+    <button role="tab" aria-selected="true">Inicio</button>
+    <button role="tab">Artículos</button>
+    <button role="tab">Contacto</button>
+  </div>
+
+  <!-- role="table" -->
+  <div role="table" aria-label="Tabla de usuarios registrados" style="margin-top: 20px;">
+    <div role="rowgroup">
+      <div role="row">
+        <div role="columnheader">Nombre</div>
+        <div role="columnheader">Correo</div>
+      </div>
+    </div>
+    <div role="rowgroup">
+      <div role="row">
+        <div role="cell">Valeria Ramos</div>
+        <div role="cell">valeria@example.com</div>
+      </div>
+      <div role="row">
+        <div role="cell">Carlos Gómez</div>
+        <div role="cell">carlos@example.com</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- role="img" -->
+  <div role="img" aria-label="Logo del sitio: una flor con colores pastel" 
+       style="width: 200px; height: 150px; background: url('https://cdn-icons-png.flaticon.com/512/616/616408.png') center/contain no-repeat;">
+  </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Propiedades ARIA</title>
+</head>
+<body>
+  <h1>Ejemplo de Propiedades ARIA</h1>
+
+  <form aria-label="Formulario de ejemplo">
+    <!-- aria-required -->
+    <label for="nombre">Nombre (obligatorio):</label>
+    <input type="text" id="nombre" aria-required="true" placeholder="Ingrese su nombre">
+
+    <!-- aria-readonly -->
+    <label for="codigo">Código de usuario (solo lectura):</label>
+    <input type="text" id="codigo" value="USR-1024" aria-readonly="true" readonly>
+
+    <!-- aria-checked -->
+    <div role="checkbox" aria-checked="false" tabindex="0" id="suscripcion" style="margin-top: 10px; padding: 5px;">
+      Suscribirse al boletín
+    </div>
+  </form>
+
+  <script>
+    const checkbox = document.getElementById('suscripcion');
+    checkbox.addEventListener('click', () => {
+      const checked = checkbox.getAttribute('aria-checked') === 'true';
+      checkbox.setAttribute('aria-checked', !checked);
+      checkbox.style.backgroundColor = !checked ? '#a3e4a3' : 'transparent';
+    });
+  </script>
+</body>
+</html>

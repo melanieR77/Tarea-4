@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Consejos de Diseño UX</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      margin: 0;
+      background-color: #fafafa;
+    }
+
+    header, main, footer {
+      padding: 15px;
+    }
+
+    header {
+      background-color: #f0f0f0;
+    }
+
+    h1 {
+      font-size: 28px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .comment-section {
+      background-color: #eee;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: underline;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Consejos Rápidos para un Mejor Diseño UX</h1>
+  </header>
+
+  <main>
+    <article>
+      <h2>Cómo Mejorar la Usabilidad</h2>
+      <p><time datetime="2024-10-15">Publicado el 15 de octubre de 2024</time></p>
+
+      <figure>
+        <img src="https://addaw.org//cdn/admin/assets/images/galeria/SRypBs4xEP7LUMVzbO1o.jpg"
+             alt="Ejemplo de imagen sobre diseño UX">
+        <figcaption>El uso de imágenes en el diseño.</figcaption>
+      </figure>
+
+      <p>El diseño de experiencia de usuario (UX) es crucial. Aquí compartimos algunos consejos esenciales:</p>
+
+      <ul>
+        <li><span style="color: green;">✔ Contraste de color adecuado</span></li>
+        <li><span style="color: red;">✘ Evita navegación confusa</span></li>
+        <li><span style="color: blue;">▶ Usa fuentes legibles</span></li>
+      </ul>
+    </article>
+
+    <section class="comment-section" aria-labelledby="comentario-titulo">
+      <h2 id="comentario-titulo">Deje su comentario</h2>
+      <form aria-label="Formulario de comentarios">
+        <div>
+          <label for="nombre">Su nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre" required>
+        </div>
+        <div>
+          <label for="comentario">Comentario:</label>
+          <textarea id="comentario" name="comentario" rows="4" placeholder="Escriba su comentario aquí" required></textarea>
+        </div>
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Blog de Diseño UX</p>
+    <p><a href="/contacto">Contáctanos</a></p>
+  </footer>
+</body>
+</html>
